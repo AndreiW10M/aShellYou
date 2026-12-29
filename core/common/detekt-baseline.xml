@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>CyclomaticComplexMethod:GenerateCorrectionsUseCase.kt$GenerateCorrectionsUseCase$suspend operator fun invoke( command: String, aiCorrections: List&lt;CorrectionSuggestion&gt; = emptyList() ): List&lt;CorrectionSuggestion&gt;</ID>
+    <ID>CyclomaticComplexMethod:SettingsDataStore.kt$SettingsDataStore$suspend fun resetAndRestoreDefaults(): Boolean</ID>
+    <ID>Filename:BackupOption.kt$in.hridayan.ashell.core.common.domain.model.backup.BackupOption.kt</ID>
+    <ID>LongMethod:GenerateCorrectionsUseCase.kt$GenerateCorrectionsUseCase$suspend operator fun invoke( command: String, aiCorrections: List&lt;CorrectionSuggestion&gt; = emptyList() ): List&lt;CorrectionSuggestion&gt;</ID>
+    <ID>LongMethod:NotificationChannelManager.kt$NotificationChannelManager$fun initialize(context: Context)</ID>
+    <ID>LongMethod:SettingsDataStore.kt$SettingsDataStore$suspend fun resetAndRestoreDefaults(): Boolean</ID>
+    <ID>MagicNumber:BackupFrequency.kt$BackupFrequency$30L</ID>
+    <ID>MagicNumber:BackupFrequency.kt$BackupFrequency$7L</ID>
+    <ID>MagicNumber:DateTimeUtils.kt$DateTimeUtils$24</ID>
+    <ID>MagicNumber:DateTimeUtils.kt$DateTimeUtils$60</ID>
+    <ID>MagicNumber:DateTimeUtils.kt$DateTimeUtils$7</ID>
+    <ID>MagicNumber:GenerateCorrectionsUseCase.kt$GenerateCorrectionsUseCase$5</ID>
+    <ID>MagicNumber:MiUiCheck.kt$MiUiCheck$1024</ID>
+    <ID>MagicNumber:SettingsKeys.kt$SettingsKeys.AiCacheDays$30</ID>
+    <ID>MatchingDeclarationName:BackupOption.kt$BackupType</ID>
+    <ID>MaxLineLength:FindAppPackageTool.kt$FindAppPackageTool$"Search for an installed application's package name by providing its common app name (e.g., 'whatsapp', 'facebook'). Returns the package name if found."</ID>
+    <ID>ModifierListSpacing:SettingsDataStore.kt$data</ID>
+    <ID>NoConsecutiveBlankLines:SettingsDataStore.kt$ </ID>
+    <ID>NoConsecutiveBlankLines:SettingsKeys.kt$ </ID>
+    <ID>NoConsecutiveBlankLines:SettingsKeys.kt$SettingsKeys$ </ID>
+    <ID>PrintStackTrace:ClipboardUtils.kt$ClipboardUtils$e</ID>
+    <ID>PrintStackTrace:FileUtils.kt$e</ID>
+    <ID>TooManyFunctions:CommandRepository.kt$CommandRepository</ID>
+    <ID>TooManyFunctions:SettingsDataStore.kt$SettingsDataStore</ID>
+    <ID>TooManyFunctions:SettingsRepository.kt$SettingsRepository</ID>
+    <ID>UnusedParameter:FileUtils.kt$context: Context</ID>
+    <ID>UnusedParameter:NotificationUtils.kt$context: Context</ID>
+    <ID>UtilityClassWithPublicConstructor:UrlUtils.kt$UrlUtils</ID>
+  </CurrentIssues>
+</SmellBaseline>

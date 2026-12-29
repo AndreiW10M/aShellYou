@@ -1,0 +1,18 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>CyclomaticComplexMethod:TunnelErrorText.kt$fun TunnelError.message(spec: TunnelSpec): TextRes</ID>
+    <ID>CyclomaticComplexMethod:TunnelStatusStyle.kt$fun TunnelEventKind.describe(context: Context, spec: TunnelSpec): String</ID>
+    <ID>LargeClass:TunnelEditorViewModel.kt$TunnelEditorViewModel : ViewModel</ID>
+    <ID>LargeClass:TunnelRunner.kt$TunnelRunner</ID>
+    <ID>LongParameterList:PortsScreen.kt$( state: PortsUiState, listState: LazyListState, contentPadding: PaddingValues, cardActions: (TunnelItem) -&gt; TunnelCardActions, viewModel: PortsViewModel, onCreate: () -&gt; Unit, onMoreOptions: () -&gt; Unit, modifier: Modifier = Modifier )</ID>
+    <ID>SpreadOperator:TextRes.kt$(id, *args.toTypedArray())</ID>
+    <ID>SpreadOperator:TextRes.kt$(text.id, *text.args.toTypedArray())</ID>
+    <ID>TooManyFunctions:PortsViewModel.kt$PortsViewModel : ViewModel</ID>
+    <ID>TooManyFunctions:TunnelEditorViewModel.kt$TunnelEditorViewModel : ViewModel</ID>
+    <ID>TooManyFunctions:TunnelEngine.kt$TunnelEngine : TunnelController</ID>
+    <ID>TooManyFunctions:TunnelRunner.kt$TunnelRunner</ID>
+    <ID>Wrapping:TunnelDetailSheet.kt$(</ID>
+  </CurrentIssues>
+</SmellBaseline>

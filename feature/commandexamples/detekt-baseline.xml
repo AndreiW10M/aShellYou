@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>ArgumentListWrapping:CommandExamplesScreen.kt$( command = entity.command, onAnalyseStart = { showAiAnalysisSheet = true })</ID>
+    <ID>CyclomaticComplexMethod:BatchManageCommandExamplesTool.kt$BatchManageCommandExamplesTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>Indentation:CommandExamplesViewModel.kt$CommandExamplesViewModel$ </ID>
+    <ID>Indentation:SearchCommandExamplesTool.kt$SearchCommandExamplesTool$ </ID>
+    <ID>InstanceOfCheckForException:CommandExamplesViewModel.kt$CommandExamplesViewModel$e is CloudNetworkException.ProviderNotConfigured</ID>
+    <ID>LargeClass:CommandExamplesViewModel.kt$CommandExamplesViewModel : ViewModel</ID>
+    <ID>LongMethod:BatchManageCommandExamplesTool.kt$BatchManageCommandExamplesTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>LongMethod:CommandExamplesViewModel.kt$CommandExamplesViewModel$fun addCommand(onSuccess: () -&gt; Unit)</ID>
+    <ID>LongMethod:CommandExamplesViewModel.kt$CommandExamplesViewModel$fun editCommand(id: Int, onSuccess: () -&gt; Unit)</ID>
+    <ID>LongMethod:CommandExamplesViewModel.kt$CommandExamplesViewModel$fun onLabelAdd(label: String)</ID>
+    <ID>LongMethod:SearchCommandExamplesTool.kt$SearchCommandExamplesTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>LongParameterList:CommandExampleCard.kt$( modifier: Modifier, id: Int, command: String, description: String, isFavourite: Boolean, labels: List&lt;String&gt;, onEdit: () -&gt; Unit, onDelete: (onSuccess: () -&gt; Unit) -&gt; Unit, onUseCommand: () -&gt; Unit, onAnalyzeCommand: () -&gt; Unit )</ID>
+    <ID>MaxLineLength:BatchManageCommandExamplesTool.kt$BatchManageCommandExamplesTool$"Perform bulk database operations (insert, update, delete) on command examples in a single tool call to save time. Provide JSON arrays formatted as strings for each operation."</ID>
+    <ID>MaxLineLength:BatchManageCommandExamplesTool.kt$BatchManageCommandExamplesTool$description = "Optional. A JSON array string of objects containing 'id' (required) and optionally 'title', 'command_string', 'labels'. Example: '[{\"id\": 1, \"title\": \"New Title\"}]'"</ID>
+    <ID>MaxLineLength:BatchManageCommandExamplesTool.kt$BatchManageCommandExamplesTool$description = "Optional. A JSON array string of objects with 'title', 'command_string', and optionally 'labels'. Example: '[{\"title\": \"A\", \"command_string\": \"cmd\", \"labels\": \"L1,L2\"}]'"</ID>
+    <ID>MaxLineLength:CmdExamplesScreenState.kt$CmdExamplesScreenState$val commandField: CmdScreenInputFieldState.CommandInputFieldState = CmdScreenInputFieldState.CommandInputFieldState()</ID>
+    <ID>MaxLineLength:CmdExamplesScreenState.kt$CmdExamplesScreenState$val descriptionField: CmdScreenInputFieldState.DescriptionInputFieldState = CmdScreenInputFieldState.DescriptionInputFieldState()</ID>
+    <ID>MaxLineLength:CommandExamplesViewModel.kt$CommandExamplesViewModel$errorMessage = if (isCommandFieldBlank) getString(R.string.field_cannot_be_blank) else commandField.errorMessage</ID>
+    <ID>MaxLineLength:CommandsFilterBottomSheet.kt$if (selected) MaterialTheme.colorScheme.onPrimaryContainer else MaterialTheme.colorScheme.onSurface</ID>
+    <ID>MaxLineLength:CommandsFilterBottomSheet.kt$if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerLowest</ID>
+    <ID>MaxLineLength:DeleteCommandExampleTool.kt$DeleteCommandExampleTool$override val description: String = "Delete a command example from the user's Command Examples library by its integer database ID."</ID>
+    <ID>MaxLineLength:SaveCommandExampleTool.kt$SaveCommandExampleTool$description = "Comma-separated string labels to categorize the command (e.g., 'Package Manager, Debloat, Battery'). Keep labels concise."</ID>
+    <ID>MaxLineLength:SaveCommandExampleTool.kt$SaveCommandExampleTool$override val description: String = "Save a shell command into the user's Command Examples library for later use. Use this for general templates like 'pm uninstall --user &lt;user&gt; &lt;package&gt;' or complex scripts with placeholders."</ID>
+    <ID>MaxLineLength:SearchCommandExamplesTool.kt$SearchCommandExamplesTool$override val description: String = "Search the user's Command Examples library for shell command templates, descriptions, or labels. Returns matching command examples along with their IDs, titles, command strings, and labels."</ID>
+    <ID>MaxLineLength:UpdateCommandExampleTool.kt$UpdateCommandExampleTool$override val description: String = "Update an existing shell command in the user's Command Examples library. You must provide the exact ID of the command (which you can get by using search_command_examples first) and optionally the fields you want to update."</ID>
+    <ID>MultiLineIfElse:UpdateCommandExampleTool.kt$UpdateCommandExampleTool$emptyList()</ID>
+    <ID>MultiLineIfElse:UpdateCommandExampleTool.kt$UpdateCommandExampleTool$labelsString.split( "," ).map { it.trim() }.filter { it.isNotEmpty() }</ID>
+    <ID>NestedBlockDepth:BatchManageCommandExamplesTool.kt$BatchManageCommandExamplesTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>NoConsecutiveBlankLines:CommandExamplesViewModel.kt$CommandExamplesViewModel$ </ID>
+    <ID>NoConsecutiveBlankLines:CommandToolModule.kt$ </ID>
+    <ID>PrintStackTrace:CommandBackupProvider.kt$CommandBackupProvider$e</ID>
+    <ID>TooManyFunctions:CommandDao.kt$CommandDao</ID>
+    <ID>TooManyFunctions:CommandExamplesViewModel.kt$CommandExamplesViewModel : ViewModel</ID>
+    <ID>TooManyFunctions:CommandRepositoryImpl.kt$CommandRepositoryImpl : CommandRepository</ID>
+    <ID>UnusedParameter:CommandExampleCard.kt$isFavourite: Boolean</ID>
+    <ID>Wrapping:CommandExamplesScreen.kt$(</ID>
+  </CurrentIssues>
+</SmellBaseline>

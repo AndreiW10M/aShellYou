@@ -1,0 +1,69 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>CyclomaticComplexMethod:AiAnalysisRepositoryImpl.kt$AiAnalysisRepositoryImpl$override suspend fun analyzeCommand(command: String, ragContext: String, fallbackModels: List&lt;String&gt;?): AnalysisResult</ID>
+    <ID>CyclomaticComplexMethod:ExecuteCommandTool.kt$ExecuteCommandTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>CyclomaticComplexMethod:GetStructuredLogcatTool.kt$GetStructuredLogcatTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>CyclomaticComplexMethod:PromptBuilder.kt$PromptBuilder$fun buildUserPrompt(command: String, ragContext: String): String</ID>
+    <ID>Indentation:AiChatDrawerUI.kt$ </ID>
+    <ID>InstanceOfCheckForException:ChatSessionManager.kt$ChatSessionManager$e is CancellationException</ID>
+    <ID>LargeClass:AiChatViewModel.kt$AiChatViewModel : ViewModel</ID>
+    <ID>LargeClass:GeminiProviderClient.kt$GeminiProviderClient : LlmProviderClient</ID>
+    <ID>LongMethod:AiAnalysisRepositoryImpl.kt$AiAnalysisRepositoryImpl$override suspend fun analyzeCommand(command: String, ragContext: String, fallbackModels: List&lt;String&gt;?): AnalysisResult</ID>
+    <ID>LongMethod:ChatSessionManager.kt$ChatSessionManager$fun sendMessage(sessionId: String, onStart: suspend () -&gt; Unit = {})</ID>
+    <ID>LongMethod:ExecuteCommandTool.kt$ExecuteCommandTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>LongMethod:GetStructuredLogcatTool.kt$GetStructuredLogcatTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>LoopWithTooManyJumpStatements:GeminiProviderClient.kt$GeminiProviderClient$while</ID>
+    <ID>MagicNumber:GetMemoryInfoTool.kt$GetMemoryInfoTool$1024</ID>
+    <ID>MagicNumber:GetStorageInfoTool.kt$GetStorageInfoTool$1024</ID>
+    <ID>MatchingDeclarationName:AiModelsScreen.kt$AiDialogKey : DialogKey</ID>
+    <ID>MaxLineLength:AiAnalysisRepositoryImpl.kt$AiAnalysisRepositoryImpl$override suspend</ID>
+    <ID>MaxLineLength:AiChatDrawerUI.kt$color = if (session.id == uiState.currentSessionId) MaterialTheme.colorScheme.secondaryContainer else Color.Transparent</ID>
+    <ID>MaxLineLength:CommandExecutionManager.kt$CommandExecutionManager$suspend</ID>
+    <ID>MaxLineLength:ExecuteCommandTool.kt$ExecuteCommandTool$"Execute a shell command on the user's device. You MUST use this tool to perform actions requested by the user. If the user hasn't explicitly allowed the command before, they will be prompted to allow it."</ID>
+    <ID>MaxLineLength:ExecuteCommandTool.kt$ExecuteCommandTool$description = "If target_mode is 'LOCAL', you can explicitly override the local ADB working mode to use: 'ROOT', 'SHIZUKU', 'TCPIP', or 'BASIC'. If omitted, it will use the user's currently selected default mode."</ID>
+    <ID>MaxLineLength:ExecuteCommandTool.kt$ExecuteCommandTool$description = "The target connection mode to run the command on: 'LOCAL', 'WIRELESS', or 'OTG'. Defaults to 'LOCAL'."</ID>
+    <ID>MaxLineLength:GetHardwareSpecsTool.kt$GetHardwareSpecsTool$"Retrieves native hardware specifications including Model, Manufacturer, Android Version, SDK, and CPU Architecture."</ID>
+    <ID>MaxLineLength:GetStructuredLogcatTool.kt$GetStructuredLogcatTool$description = "Optional log level to filter by (e.g., '*:E' for errors, '*:W' for warnings). Default is '*:D'."</ID>
+    <ID>MaxLineLength:GetStructuredLogcatTool.kt$GetStructuredLogcatTool$override val description: String = "Fetch recent logcat output. Uses 'logcat -d' to safely fetch logs without hanging. Returns raw text logs."</ID>
+    <ID>MaxLineLength:QueryInstalledAppsTool.kt$QueryInstalledAppsTool$label.contains(searchQuery, ignoreCase = true) || appInfo.packageName.contains(searchQuery, ignoreCase = true)</ID>
+    <ID>MaxLineLength:QueryInstalledAppsTool.kt$QueryInstalledAppsTool$override val description: String = "Query the installed applications on the device. Returns a JSON array of apps. Use this instead of running 'pm list packages' via shell to save tokens and get structured data."</ID>
+    <ID>MaxLineLength:QueryInstalledAppsTool.kt$QueryInstalledAppsTool$val includeSystemApps = args?.get("include_system_apps")?.jsonPrimitive?.content?.toBooleanStrictOrNull() ?: false</ID>
+    <ID>MultiLineIfElse:ExecuteCommandTool.kt$ExecuteCommandTool$fallbackMode</ID>
+    <ID>NestedBlockDepth:ExecuteCommandTool.kt$ExecuteCommandTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>NestedBlockDepth:GetStructuredLogcatTool.kt$GetStructuredLogcatTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>NoConsecutiveBlankLines:AiToolModule.kt$ </ID>
+    <ID>NoConsecutiveBlankLines:ToolRegistry.kt$ </ID>
+    <ID>NoSemicolons:ChatSessionManager.kt$ChatSessionManager$;</ID>
+    <ID>PrintStackTrace:AiBackupProvider.kt$AiBackupProvider$e</ID>
+    <ID>ReturnCount:AiAnalysisRepositoryImpl.kt$AiAnalysisRepositoryImpl$override suspend fun analyzeCommand(command: String, ragContext: String, fallbackModels: List&lt;String&gt;?): AnalysisResult</ID>
+    <ID>ReturnCount:CommandExecutionManager.kt$CommandExecutionManager$suspend fun requestPermission(command: String): PermissionResult</ID>
+    <ID>ReturnCount:ExecuteCommandTool.kt$ExecuteCommandTool$override suspend fun execute(args: JsonObject?): String</ID>
+    <ID>StringTemplate:GetDisplayMetricsTool.kt$GetDisplayMetricsTool$${height}</ID>
+    <ID>SwallowedException:AiChatViewModel.kt$AiChatViewModel$e: Exception</ID>
+    <ID>SwallowedException:ApiKeyRepositoryImpl.kt$ApiKeyRepositoryImpl$e: Exception</ID>
+    <ID>SwallowedException:ChatSessionManager.kt$ChatSessionManager$dbE: Exception</ID>
+    <ID>SwallowedException:GeminiRequestMapper.kt$GeminiRequestMapper$e: Exception</ID>
+    <ID>SwallowedException:GetDisplayMetricsTool.kt$GetDisplayMetricsTool$e: Exception</ID>
+    <ID>SwallowedException:MarkdownMessageContent.kt$e: Exception</ID>
+    <ID>ThrowsCount:GeminiResponseHandler.kt$GeminiResponseHandler$suspend fun handleError(provider: LlmProvider, response: HttpResponse): Nothing</ID>
+    <ID>TooManyFunctions:ChatDao.kt$ChatDao</ID>
+    <ID>TooManyFunctions:ChatRepository.kt$ChatRepository</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val AUTOCOMPLETE = "autocomplete"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val COMMAND = "command"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val CRITICAL = "CRITICAL"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val DANGEROUS = "DANGEROUS"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val DANGER_LEVEL = "dangerLevel"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val DESCRIPTION = "description"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val GIBBERISH = "GIBBERISH"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val INVALID = "INVALID"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val LOW_RISK = "LOW_RISK"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val MODERATE = "MODERATE"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val PARTIAL = "PARTIAL"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val SAFE = "SAFE"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val STATUS = "status"</ID>
+    <ID>UnusedPrivateProperty:PromptBuilder.kt$PromptBuilder$private const val USE_CASES = "useCases"</ID>
+    <ID>Wrapping:GetStructuredLogcatTool.kt$GetStructuredLogcatTool$(</ID>
+  </CurrentIssues>
+</SmellBaseline>

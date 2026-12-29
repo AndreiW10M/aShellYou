@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>MagicNumber:NavTransitions.kt$200</ID>
+    <ID>MagicNumber:NavTransitions.kt$250</ID>
+    <ID>MagicNumber:NavTransitions.kt$350</ID>
+    <ID>MagicNumber:NavTransitions.kt$50</ID>
+    <ID>MagicNumber:NavTransitions.kt$75</ID>
+    <ID>NoConsecutiveBlankLines:NavRoutes.kt$ </ID>
+  </CurrentIssues>
+</SmellBaseline>

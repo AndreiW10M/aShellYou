@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>MaxLineLength:CrashDetailsScreen.kt$"Brand: $deviceBrand\nModel: $deviceModel\nManufacturer: $manufacturer\nAndroid version: $androidVersion\nSOC manufacturer: $socManufacturer\nCPU abi: $cpuAbi"</ID>
+    <ID>MaxLineLength:CrashReportScreen.kt$"Brand: $deviceBrand\nModel: $deviceModel\nManufacturer: $manufacturer\nAndroid version: $androidVersion\nSOC manufacturer: $socManufacturer\nCPU abi: $cpuAbi"</ID>
+    <ID>Wrapping:CrashDetailsScreen.kt$(</ID>
+    <ID>Wrapping:CrashReportScreen.kt$(</ID>
+  </CurrentIssues>
+</SmellBaseline>

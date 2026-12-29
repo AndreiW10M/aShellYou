@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<SmellBaseline>
+  <ManuallySuppressedIssues/>
+  <CurrentIssues>
+    <ID>MultiLineIfElse:HomeScreen.kt$shown</ID>
+    <ID>MultiLineIfElse:HomeScreen.kt$stringResource( R.string.port_forward_names_and_more, shown, hidden )</ID>
+    <ID>NoConsecutiveBlankLines:RebootOptionsDialog.kt$ </ID>
+    <ID>UnusedPrivateMember:HomeScreen.kt$@Preview(showBackground = true) @Composable private fun NavItemCompactCardPreview()</ID>
+    <ID>UnusedPrivateMember:RebootOptionsDialog.kt$@Preview(showBackground = true) @Composable private fun RebootOptionsDialogPreview()</ID>
+  </CurrentIssues>
+</SmellBaseline>

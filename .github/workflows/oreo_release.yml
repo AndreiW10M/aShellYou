@@ -1,0 +1,44 @@
+name: Android 8.1 Release
+
+on:
+  push:
+    tags:
+      - 'oreo-*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+
+      - name: Build and sign
+        run: |
+          PASSWORD="$(openssl rand -hex 24)"
+          echo "::add-mask::$PASSWORD"
+          export KEYSTORE_PATH="$RUNNER_TEMP/release.jks"
+          export KEYSTORE_PASSWORD="$PASSWORD"
+          export KEY_PASSWORD="$PASSWORD"
+          export KEY_ALIAS=andreiw10m
+          keytool -genkeypair -keystore "$KEYSTORE_PATH" -storepass "$PASSWORD" -keypass "$PASSWORD" -alias "$KEY_ALIAS" -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=AndreiW10M"
+          chmod +x gradlew
+          ./gradlew assembleFdroidRelease
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: AndreiW10M/aShellYou
+        run: gh release create "$GITHUB_REF_NAME" app/build/outputs/apk/fdroid/release/*.apk --verify-tag --generate-notes

@@ -1,0 +1,38 @@
+plugins {
+    alias(libs.plugins.ashell.android.feature)
+    alias(libs.plugins.ashell.android.room)
+    alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.compose.stability.analyzer)
+    id("kotlin-parcelize")
+}
+
+android {
+    namespace = "in.hridayan.ashell.settings"
+}
+
+dependencies {
+    implementation(project(":core:resources"))
+
+    implementation(libs.aboutlibraries.core)
+    implementation(libs.material.icons.extended)
+    implementation(libs.datastore.preferences)
+    implementation(libs.androidx.documentfile)
+    implementation(libs.serialization.json)
+    implementation(libs.androidx.work.runtime.ktx)
+    implementation(libs.androidx.compose.animation)
+    implementation(libs.hilt.work)
+    implementation(libs.ktor.client.core)
+    implementation(libs.ktor.client.cio)
+    implementation(libs.ktor.client.content.negotiation)
+    implementation(libs.ktor.serialization.kotlinx.json)
+    implementation(libs.shapeindicators)
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
+    implementation(libs.compose.settings.graph)
+    implementation(libs.androidx.appcompat)
+
+    ksp(libs.hilt.compiler)
+
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.espresso.core)
+}
