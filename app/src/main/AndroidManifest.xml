@@ -50,6 +50,8 @@
         <package android:name="af.shizuku.plus.api" />
     </queries>
 
+    <uses-sdk tools:overrideLibrary="in.hridayan.settingsgraph,in.hridayan.lazyselectioncontainer,in.hridayan.shapeindicators" />
+
     <application
         android:name=".App"
         android:allowBackup="true"
