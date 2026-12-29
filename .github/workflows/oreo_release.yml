@@ -35,7 +35,7 @@ jobs:
           export KEY_ALIAS=andreiw10m
           keytool -genkeypair -keystore "$KEYSTORE_PATH" -storepass "$PASSWORD" -keypass "$PASSWORD" -alias "$KEY_ALIAS" -keyalg RSA -keysize 4096 -validity 10000 -dname "CN=AndreiW10M"
           chmod +x gradlew
-          ./gradlew assembleFdroidRelease
+          ./gradlew assembleFdroidRelease --max-workers=2 '-Dorg.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=1g' -Pkotlin.compiler.execution.strategy=in-process
 
       - name: Publish
         env:
