@@ -271,7 +271,7 @@ fun HomeScreen(
                         )
                     }
 
-                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                    run {
                         WirelessDebuggingCard(
                             modifier = Modifier.fillMaxWidth(),
                             status = wifiAdbStatus,
@@ -474,7 +474,7 @@ private fun OtgAdbCard(
     )
 }
 
-@RequiresApi(Build.VERSION_CODES.R)
+
 @Composable
 private fun WirelessDebuggingCard(
     modifier: Modifier = Modifier,
